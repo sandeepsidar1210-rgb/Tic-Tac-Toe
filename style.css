@@ -34,6 +34,8 @@ body{
     border:none;
     box-shadow: 0 0 1rem rgba(0,0,0.1);
     font-size: 8vmin;
+    background-color: aliceblue;
+    color: black;
 
 }
 
@@ -44,5 +46,45 @@ body{
     border-radius: 1rem;
     font-size: 1.25rem;
     border:none;
+    display: block;
+    margin: 1rem auto;
+
+}
+
+.msg-container{
+    height:90vmin;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4 rem;
+}
+
+
+#msg{
+    padding: 1rem;
+    color: rgb(42, 11, 11);
+    text-align: center;
+    font-size: 2rem;
+    text-decoration: underline;
+    
+}
+
+#new_btn{
+    padding:1rem;
+    background-color: rgb(214, 65, 65);
+    color: aliceblue;
+    border-radius: 1rem;
+    font-size: 1.00rem;
+    border:none;
+    display: block;
+    margin: 1rem auto;
+}
+
+.hide{
+    display :none;
+}
+.hide1{
+     display :none;
 
 }
