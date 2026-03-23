@@ -63,10 +63,11 @@ body{
 
 #msg{
     padding: 1rem;
-    color: rgb(42, 11, 11);
+    color: rgb(0, 140, 255);
     text-align: center;
     font-size: 2rem;
     text-decoration: underline;
+    text-shadow: black;
     
 }
 
@@ -87,4 +88,11 @@ body{
 .hide1{
      display :none;
 
+}
+
+.o{
+    color: blue;
+}
+.x{
+    color:crimson
 }
